@@ -1,0 +1,12 @@
+{
+  "api_key": "sk-or-v1-",
+  "base_urls": [
+    "https://openrouter.ai/api/v1"
+  ],
+  "selected_base_url": "https://openrouter.ai/api/v1",
+  "models": [
+    "openai/gpt-4o-mini"
+  ],
+  "selected_model": "openai/gpt-4o-mini",
+  "proxy": "127.0.0.1:10808"
+}
